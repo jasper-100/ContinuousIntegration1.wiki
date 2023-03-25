@@ -1,1 +1,1 @@
-After having created your “GradeConverter” method, develop fifteen (15) unit test cases that provide full code coverage of the “GradeConverter” method. 
+Within the program, create a class called “Grades” and a method called “GradeConverter”. The “GradeConverter” method will perform the task of converting of the numeric grade into the corresponding letter grade as per the above table and will return the proper letter grade. After having created the “GradeConverter” method, develop fifteen (15) unit test cases that provide full code coverage of the “GradeConverter” method. 
