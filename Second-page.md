@@ -1,0 +1,1 @@
+After having created your “GradeConverter” method, develop fifteen (15) unit test cases that provide full code coverage of the “GradeConverter” method. 
