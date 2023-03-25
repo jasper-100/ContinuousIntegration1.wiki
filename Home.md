@@ -1,2 +1,3 @@
 Welcome to the ContinuousIntegration1 wiki!
-Within the program, create a class called “Grades” and a method called “GradeConverter”. The “GradeConverter” method will perform the task of converting of the numeric grade into the corresponding letter grade as per the above table and will return the proper letter grade.
+Welcome to our project's wiki! Here, we provide instructions on how to contribute to our project, including information on how to set up a development environment, how to submit bug reports and feature requests, and how to contribute code or documentation.
+
